@@ -120,12 +120,12 @@ if __name__ == "__main__":
             print(f"{file.name} → {category}")
 
         # Ask for confirmation before moving this batch
-        confirm = input("\nMove these files? (y/n): ")
-        if confirm.lower() == "y":
+        #confirm = input("\nMove these files? (y/n): ")
+        #if confirm.lower() == "y":
             for file, category in file_moves[-len(file_batch):]:  # only move this batch
                 move_file_to_category(file, category)
             print("Batch moved.\n")
-        else:
-            print("Stopping processing. No more batches will be processed.\n")
-            break  # stop the outer loop immediately
+        #else:
+        #    print("Stopping processing. No more batches will be processed.\n")
+        #    break  # stop the outer loop immediately
 
