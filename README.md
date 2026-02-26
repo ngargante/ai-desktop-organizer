@@ -14,11 +14,11 @@ The script:
 
 1. Install [Ollama](https://ollama.com/download) on your system.    
 
-3. Install the required Python packages. From your project folder, run:
+2. Install the required Python packages. From your project folder, run:
 
 > pip install pypdf ollama
 
-4. Run the script:
+3. Run the script:
 
 > python organize.py
 
